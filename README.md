@@ -77,4 +77,4 @@ Solder the SMD parts first, then the power header. It sits on the back and its j
 
 **Power header:** pins 1 and 2 (the square pad end) are +12 V, 3 to 8 are ground, 9 and 10 (-12 V) are not connected. Check this against your own cable.
 
-**Check before ordering:** print the panel PDF at 100% and lay your own parts on it. The switch footprint and the switch slots in the panel are not verified with real parts yet. When JLCPCB places the parts, check the rotation of the MOSFETs in the preview.
+**Check before ordering:** print the panel PDF at 100% and lay your own parts on it. The switch footprint and the switch slots in the panel are not verified with real parts yet. When you have the parts placed for you, check the rotation of the MOSFETs in the preview.
