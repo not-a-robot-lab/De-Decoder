@@ -26,14 +26,16 @@ Inputs A and B select one of four rows. Each row has an LED and a switch. When t
 
 Together the switches give all 16 two-input functions. For example:
 
-| Function | Switches on |
-|---|---|
-| AND | 11 |
-| OR | 10, 01, 11 |
-| XOR | 10, 01 |
-| NAND | 00, 10, 01 |
-| NOR | 00 |
-| XNOR | 00, 11 |
+| Function | 00 | 10 | 01 | 11 |
+|---|---|---|---|---|
+| AND | off | off | off | **on** |
+| OR | off | **on** | **on** | **on** |
+| XOR | off | **on** | **on** | off |
+| NAND | **on** | **on** | **on** | off |
+| NOR | **on** | off | off | off |
+| XNOR | **on** | off | off | **on** |
+
+The columns are the four switches, from top to bottom on the panel.
 
 ## What changed in rev 1.1
 
