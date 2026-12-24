@@ -2,7 +2,14 @@
 
 A discrete programmable logic gate for Eurorack, where 4 switches set the truth table. The only transistor used is the 2N7002, also in place of the diodes.
 
-> **Status:** rev 1.0 was built and tested, and it works. **Rev 1.1 has not been built yet.** The logic was checked in software only.
+> **Status:** rev 1.0 was built and tested, and it works. **Rev 1.1 and the DIY version have not been built yet.** Their logic was checked in software only.
+
+## Two versions
+
+| Version | Size | Parts | Where |
+|---|---|---|---|
+| SMD | 3HP | 2N7002, can be assembled by JLCPCB | this page |
+| DIY | 4HP | 2N7000, all through-hole, drillable panel | [`diy-4hp/`](diy-4hp/) |
 
 ![Schematic](images/schematic.png)
 
@@ -50,6 +57,7 @@ Together the switches give all 16 two-input functions. For example:
 | `kicad/` | KiCad board (no KiCad schematic) |
 | `jlcpcb/` | BOM and placement file for the SMD parts, all on the back |
 | `panel/` | Panel drawing at true scale (PDF) and laser cutting file (SVG) |
+| `diy-4hp/` | The through-hole version, with its own files and build notes |
 | `rev-1.0/` | The old, tested version |
 
 ## Building it

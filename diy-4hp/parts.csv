@@ -1,0 +1,12 @@
+Qty,Part,Value / type,References,Note
+14,MOSFET,2N7000 (TO-92),Q1 Q2 Q4 Q5 Q6 Q8 Q9 Q10 Q22 Q26 Q27 Q28 Q29 Q30,Q26-Q30 are used as diodes. Not BS170: its pins are the other way around
+6,Resistor,"10k, 1/4 W",R5 R6 R7 R8 R19 R20,
+5,Resistor,"4k7, 1/4 W",R11 R16 R17 R18 R22,LED brightness
+4,Resistor,"100k, 1/4 W",R24 R25 R26 R27,
+1,Resistor,"1k, 1/4 W",R21,
+1,Electrolytic capacitor,"10 uF, 25 V or more, 5 mm diameter, 2 mm pitch",C1,Watch the polarity
+1,Ceramic capacitor,"100 nF, 5 mm pitch",C2,
+5,LED,3 mm,LED1 LED2 LED3 LED4 LED5,Short leg in the square pad
+4,Toggle switch,SMTS-102-A2 (PCB pins),U1 U2 U3 U4,Lever up = on
+3,Jack,PJ398SM (Thonkiconn),JA1 JA2 JA3,
+1,Pin header,"2x5, 2.54 mm",J1,"Pins 1-2 +12 V, 3-8 GND, 9-10 not connected"
