@@ -11,7 +11,6 @@ The same module as the 3HP version, but easy to build yourself: only through-hol
 - 14x 2N7000 instead of 2N7002. Five of them are used as diodes.
 - SMTS-102-A2 toggle switches, lever up = on
 - 3 mm LEDs
-- Two extra 100k resistors (R26, R27) in front of the output MOSFET, because a 2N7000 can start to conduct at a lower voltage
 
 ## Files
 

@@ -8,7 +8,7 @@ A discrete programmable logic gate for Eurorack, where 4 switches set the truth 
 
 | Version | Size | Parts | Where |
 |---|---|---|---|
-| SMD | 3HP | 2N7002, can be assembled by JLCPCB | this page |
+| SMD | 3HP | 2N7002 or BSS138, can be assembled by JLCPCB | this page |
 | DIY | 4HP | 2N7000, all through-hole, drillable panel | [`diy-4hp/`](diy-4hp/) |
 
 ![Schematic](images/schematic.png)
@@ -37,9 +37,10 @@ Together the switches give all 16 two-input functions. For example:
 
 ## What changed in rev 1.1
 
-- 14 MOSFETs instead of 30, and 14 resistors instead of 23
+- 14 MOSFETs instead of 30, and 16 resistors instead of 23
 - The decoder rows and the bus are now active low, so the LEDs hang directly on the rows
 - 100k pull-downs on the inputs instead of MOSFET clamps, so an unpatched input reads low
+- Two 100k resistors (R26, R27) at the gate of the output MOSFET, so the circuit depends less on the exact MOSFET. Both 2N7002 and BSS138 can be used, also mixed.
 - Fits 3HP
 
 ## Specs
