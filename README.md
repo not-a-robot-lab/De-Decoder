@@ -8,7 +8,7 @@ A discrete programmable logic gate for Eurorack, where 4 switches set the truth 
 
 | Version | Size | Parts | Where |
 |---|---|---|---|
-| SMD | 3HP | 2N7002 or BSS138, can be assembled by JLCPCB | this page |
+| SMD | 3HP | 2N7002 or BSS138 | this page |
 | DIY | 4HP | 2N7000, all through-hole, drillable panel | [`diy-4hp/`](diy-4hp/) |
 
 ![Schematic](images/schematic.png)
