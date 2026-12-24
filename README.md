@@ -58,7 +58,7 @@ The columns are the four switches, from top to bottom on the panel.
 | `Schematic_De_Decoder.pdf` | Schematic |
 | `Gerber_De_Decoder.zip` | Gerbers and drill file |
 | `kicad/` | KiCad board (no KiCad schematic) |
-| `jlcpcb/` | BOM and placement file for the SMD parts, all on the back |
+| `assembly/` | BOM and placement file for the SMD parts, all on the back |
 | `panel/` | Panel drawing at true scale (PDF) and laser cutting file (SVG) |
 | `diy-4hp/` | The through-hole version, with its own files and build notes |
 | `rev-1.0/` | The old, tested version |
