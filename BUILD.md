@@ -8,7 +8,7 @@ All parts are in [`parts.csv`](parts.csv).
 
 ## What you need
 
-- Soldering iron with a small chisel tip, around 330 to 350 °C (a bit more for lead-free solder)
+- Soldering iron with a small chisel tip, around 330 to 350 °C
 - Thin solder, 0.5 mm or thinner
 - Pointed tweezers
 - Multimeter
