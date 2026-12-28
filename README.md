@@ -53,9 +53,9 @@ The columns are the four switches, from top to bottom on the panel.
 | `Schematic_De_Decoder.pdf` | Schematic |
 | `BUILD.md` | Build guide |
 | `parts.csv` | Complete parts list for the kit |
-| `kicad/` | KiCad boards: the PCB and the aluminium panel (no KiCad schematic) |
+| `kicad/` | KiCad board (no KiCad schematic) |
 | `assembly/` | Everything to order it: Gerbers with drill file, BOM and placement file for the SMD parts (all on the back) |
-| `panel/` | Panel drawing at true scale (PDF), laser cutting file (SVG) and Gerber files for an aluminium panel (1 layer, 1.6 mm) |
+| `panel/` | Laser-cut panel: cutting file (SVG) and drawing at true scale (PDF). Optional: Gerber for an aluminium version (1 layer, 1.6 mm) |
 | `rev-1.0/` | The old, tested version |
 
 ## Building it
