@@ -32,10 +32,6 @@ Take one value out of its bag at a time, so nothing gets mixed up.
 2. **Capacitors C1 and C2.** They have no marking and can go either way round. C1 is the largest one.
 3. **MOSFETs.** The three legs fit only one way. Touch something grounded first, because static electricity can damage them.
 
-Check every joint. A MOSFET has one leg on one side and two legs on the other side. Make sure there is no solder between those two legs.
-
-Do you measure a connection between them on Q26, Q27, Q28, Q29 or Q30? That is normal: the board already connects them there. You don't have to do anything.
-
 ## Step 2: power header (back)
 
 Put the header on the back and solder it on the front. Do this **before** the switches and the Q jack, because they sit right next to these joints.
