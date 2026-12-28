@@ -14,11 +14,8 @@ All parts are in [`parts.csv`](parts.csv).
 - Thin solder, 0.5 mm or thinner
 - Pointed tweezers
 - Multimeter
-- Good light, and a magnifier if you like
 
 ## How to solder an SMD part
-
-It is the same few steps for every part:
 
 1. Put a little solder on **one** pad.
 2. Hold the part with tweezers. Melt the solder on that pad and slide the part into place.
@@ -30,15 +27,13 @@ A good joint is shiny and curves up from the pad to the part. Too much solder? C
 
 ## Step 1: the easy part, SMD (back)
 
-Take one value out of its bag at a time, so nothing gets mixed up.
-
 1. **Resistors.** They can go either way round. Read the number on top: 103 or 1002 is 10k, 472 or 4701 is 4.7k, 104 or 1003 is 100k, 102 or 1001 is 1k.
 2. **Capacitors C1 and C2.** They have no marking and can go either way round. C1 is the largest one.
 3. **MOSFETs.** The three legs fit only one way.
 
 ## Step 2: power header (back)
 
-From here on it is through-hole, so take your time. Put the header on the back and solder it on the front. Do this **before** the switches and the Q jack, because they sit right next to these joints.
+Put the header on the back and solder it on the front. Do this **before** the switches and the Q jack, because they sit right next to these joints.
 
 ## Step 3: switches, jacks and LEDs (front)
 
@@ -70,7 +65,7 @@ Move the switch next to the LED that is on up. LED5 lights up and Q goes high, t
 
 ## If something does not work
 
-First look at the joints with a magnifier and heat the doubtful ones again with a bit of fresh solder. That solves most problems.
+Reflow any doubtful joints first.
 
 | What you see | Where to look |
 |---|---|
@@ -84,7 +79,7 @@ First look at the joints with a magnifier and heat the doubtful ones again with 
 | LED5 works, but Q does not | Q22, R20, R21, R26, R27 |
 | Q works, but LED5 does not | LED5, R22 |
 
-Voltages to measure, with the black lead on ground:
+Voltages, relative to ground:
 
 | Where | Q high | Q low |
 |---|---|---|
