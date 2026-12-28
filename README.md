@@ -55,7 +55,7 @@ The columns are the four switches, from top to bottom on the panel.
 | `parts.csv` | Complete parts list for the kit |
 | `kicad/` | KiCad board (no KiCad schematic) |
 | `assembly/` | Everything to order it: Gerbers with drill file, BOM and placement file for the SMD parts (all on the back) |
-| `panel/` | Laser-cut panel: cutting file (SVG) and drawing at true scale (PDF). Optional: Gerber for an aluminium version (1 layer, 1.6 mm) |
+| `panel/` | Laser-cut panel: cutting file (SVG) and drawing at true scale (PDF). Optional: Gerber for a bare aluminium version without labels (1 layer, 1.6 mm). It is mirrored: the bare metal back of the board is the front of the panel |
 | `rev-1.0/` | The old, tested version |
 
 ## Building it
