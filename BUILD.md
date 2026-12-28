@@ -10,8 +10,7 @@ All parts are in [`parts.csv`](parts.csv).
 
 - Soldering iron with a small chisel tip, around 330 to 350 °C (a bit more for lead-free solder)
 - Thin solder, 0.5 mm or thinner
-- Flux and pointed tweezers
-- Solder wick, for when there is too much solder
+- Pointed tweezers
 - Multimeter
 - Good light, and a magnifier if you like
 
@@ -21,9 +20,9 @@ All parts are in [`parts.csv`](parts.csv).
 2. Hold the part with tweezers. Melt the solder on that pad and slide the part into place.
 3. Check that it is straight and flat. If not, melt the pad again and move it.
 4. Solder the other pad or pads.
-5. Go back to the first pad and add a bit of fresh solder or flux.
+5. Go back to the first pad and add a bit of fresh solder.
 
-A good joint is shiny and curves up from the pad to the part. With too much solder, use the wick.
+A good joint is shiny and curves up from the pad to the part. Too much solder? Clean the tip and touch the joint again: the tip takes some of the solder with it.
 
 ## Step 1: SMD parts (back)
 
@@ -71,7 +70,7 @@ Move the switch next to the LED that is on up. LED5 lights up and Q goes high, t
 
 ## If something does not work
 
-First look at the joints with a magnifier and heat the doubtful ones again with some flux. That solves most problems.
+First look at the joints with a magnifier and heat the doubtful ones again with a bit of fresh solder. That solves most problems.
 
 | What you see | Where to look |
 |---|---|
