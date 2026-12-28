@@ -46,6 +46,7 @@ Put the header on the back and solder it on the front. Do this **before** the sw
 ## Step 4: check before you connect power
 
 - Check for shorts between +12 V and ground.
+- The red stripe of the ribbon cable goes to the white bar next to the header (-12 V side).
 - Check your power cable. On this board, pins 1 and 2 (the end with the square pad, marked +12V) are +12 V, 3 to 8 are ground, 9 and 10 are not connected.
 
 If you plug the cable in the wrong way round, the module does not work, but Q26 protects it.

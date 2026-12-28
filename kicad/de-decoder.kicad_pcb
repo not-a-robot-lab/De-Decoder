@@ -2686,6 +2686,8 @@
     )
   )
 
+  (gr_rect (start 113.77 128.929999) (end 114.25 134.129999)
+    (stroke (width 0.1) (type default)) (fill solid) (layer "B.SilkS") (tstamp ac9d72f6-95ba-437b-b823-792379b6f4d9))
   (gr_line (start 107.25 132.799999) (end 107.25 134.72)
     (stroke (width 1.7) (type default)) (layer "B.Mask") (tstamp ace617f7-dbe4-4e59-a548-17a38b0320b9))
   (gr_rect (start 100 50) (end 114.5 150)
