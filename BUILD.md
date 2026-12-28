@@ -36,29 +36,6 @@ Take one value out of its bag at a time, so nothing gets mixed up.
 
 Put the header on the back and solder it on the front. Do this **before** the switches and the Q jack, because they sit right next to these joints.
 
-## Aluminium panel: draw your own labels (optional)
-
-The laser-cut panel has its labels already. The aluminium panel is bare metal, so you can draw them yourself with a permanent marker, such as a Sharpie. Do this before step 3, while the panel is still loose.
-
-1. Hold the panel with the bare metal side towards you and the four small LED slots on the left.
-2. Sand it lightly in one direction with fine paper. This gives a brushed look and hides scratches.
-3. Wipe it clean with alcohol and let it dry.
-4. Draw the labels to the right of the holes, from top to bottom:
-
-| Next to | Label |
-|---|---|
-| Top jack | A |
-| Second jack | B |
-| Switch 1 | 00 |
-| Switch 2 | 10 |
-| Switch 3 | 01 |
-| Switch 4 | 11 |
-| Bottom jack | Q |
-
-Made a mistake? Wipe it off with alcohol and draw it again.
-
-Marker rubs off bare metal over time. Thin layers of clear spray protect it. Test the spray first on a spare panel or a piece of scrap metal, because some sprays make the ink run.
-
 ## Step 3: switches, jacks and LEDs (front)
 
 1. Put the switches, jacks and LEDs in the board. Do not solder them yet.
