@@ -30,7 +30,7 @@ Take one value out of its bag at a time, so nothing gets mixed up.
 
 1. **Resistors.** Start here, they are the easiest. They can go either way round. Read the number on top: 103 or 1002 is 10k, 472 or 4701 is 4.7k, 104 or 1003 is 100k, 102 or 1001 is 1k.
 2. **Capacitors C1 and C2.** They have no marking and can go either way round. C1 is the largest one.
-3. **MOSFETs.** The three legs fit only one way. Touch something grounded first, because static electricity can damage them.
+3. **MOSFETs.** The three legs fit only one way.
 
 ## Step 2: power header (back)
 
