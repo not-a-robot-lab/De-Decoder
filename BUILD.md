@@ -1,6 +1,8 @@
 # Build guide
 
-The De Decoder is a kit to learn SMD soldering. It has 32 SMD parts, but only two kinds of package that matter: 0805 (resistors) and SOT-23 (the MOSFET, 14 times the same one).
+The De Decoder is a kit to get started with SMD soldering. SMD is the easy part: the parts lie flat on the board, you see every joint while you make it, and there are no legs to bend or cut. The 32 SMD parts go on first, and they are nearly all resistors and one type of MOSFET.
+
+The through-hole parts come after that. They are the harder part: they have to sit straight, line up with the panel and are difficult to take out again.
 
 All parts are in [`parts.csv`](parts.csv).
 
@@ -16,6 +18,8 @@ All parts are in [`parts.csv`](parts.csv).
 
 ## How to solder an SMD part
 
+It is the same few steps for every part:
+
 1. Put a little solder on **one** pad.
 2. Hold the part with tweezers. Melt the solder on that pad and slide the part into place.
 3. Check that it is straight and flat. If not, melt the pad again and move it.
@@ -24,21 +28,21 @@ All parts are in [`parts.csv`](parts.csv).
 
 A good joint is shiny and curves up from the pad to the part. Too much solder? Clean the tip and touch the joint again.
 
-## Step 1: SMD parts (back)
+## Step 1: the easy part, SMD (back)
 
 Take one value out of its bag at a time, so nothing gets mixed up.
 
-1. **Resistors.** Start here, they are the easiest. They can go either way round. Read the number on top: 103 or 1002 is 10k, 472 or 4701 is 4.7k, 104 or 1003 is 100k, 102 or 1001 is 1k.
+1. **Resistors.** They can go either way round. Read the number on top: 103 or 1002 is 10k, 472 or 4701 is 4.7k, 104 or 1003 is 100k, 102 or 1001 is 1k.
 2. **Capacitors C1 and C2.** They have no marking and can go either way round. C1 is the largest one.
 3. **MOSFETs.** The three legs fit only one way.
 
 ## Step 2: power header (back)
 
-Put the header on the back and solder it on the front. Do this **before** the switches and the Q jack, because they sit right next to these joints.
+From here on it is through-hole, so take your time. Put the header on the back and solder it on the front. Do this **before** the switches and the Q jack, because they sit right next to these joints.
 
 ## Step 3: switches, jacks and LEDs (front)
 
-1. Put the switches, jacks and LEDs in the board. Do not solder them yet.
+1. Put the switches, jacks and LEDs in the board. Do not solder them yet: once they are soldered, they are hard to move.
 2. **LEDs:** the short leg goes in the square pad.
 3. Fit the panel and put the nuts on the jacks.
 4. Push the LEDs into their slots until they are level with the panel.

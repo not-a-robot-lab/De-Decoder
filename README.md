@@ -2,7 +2,7 @@
 
 An SMD soldering starter kit for Eurorack: a discrete programmable logic gate, where 4 switches set the truth table. The only transistor used is the 2N7002, 14 times, also in place of the diodes.
 
-New to SMD? Start with the [build guide](BUILD.md).
+New to SMD? It is easier than through-hole. Start with the [build guide](BUILD.md).
 
 > **Status:** rev 1.0 was built and tested, and it works. **Rev 1.1 has not been built yet.** The logic was checked in software only.
 
