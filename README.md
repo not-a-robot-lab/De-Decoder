@@ -1,6 +1,8 @@
 # De Decoder
 
-A discrete programmable logic gate for Eurorack, where 4 switches set the truth table. The only transistor used is the 2N7002, also in place of the diodes.
+An SMD soldering starter kit for Eurorack: a discrete programmable logic gate, where 4 switches set the truth table. The only transistor used is the 2N7002, 14 times, also in place of the diodes.
+
+New to SMD? Start with the [build guide](BUILD.md).
 
 > **Status:** rev 1.0 was built and tested, and it works. **Rev 1.1 has not been built yet.** The logic was checked in software only.
 
@@ -49,6 +51,8 @@ The columns are the four switches, from top to bottom on the panel.
 | File | What it is |
 |---|---|
 | `Schematic_De_Decoder.pdf` | Schematic |
+| `BUILD.md` | Build guide |
+| `parts.csv` | Complete parts list for the kit |
 | `kicad/` | KiCad board (no KiCad schematic) |
 | `assembly/` | Everything to order it: Gerbers with drill file, BOM and placement file for the SMD parts (all on the back) |
 | `panel/` | Panel drawing at true scale (PDF) and laser cutting file (SVG) |
@@ -58,14 +62,7 @@ The columns are the four switches, from top to bottom on the panel.
 
 ![PCB](images/pcb.png)
 
-Parts to solder by hand:
-
-- 3x PJ398SM jack (Thonkiconn)
-- 4x SS12D10 slide switch, G7 lever
-- 5x LED 2x5x7 mm
-- 1x 2x5 pin header, 2.54 mm
-
-Solder the SMD parts first, then the power header. It sits on the back and its joints are on the front, between the last switch and the Q jack. Then the switches, jacks and LEDs.
+The [build guide](BUILD.md) has the placement map, the solder order, a test and help if something does not work.
 
 **Power header:** pins 1 and 2 (the square pad end) are +12 V, 3 to 8 are ground, 9 and 10 (-12 V) are not connected. Check this against your own cable.
 
