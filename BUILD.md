@@ -22,7 +22,7 @@ All parts are in [`parts.csv`](parts.csv).
 4. Solder the other pad or pads.
 5. Go back to the first pad and add a bit of fresh solder.
 
-A good joint is shiny and curves up from the pad to the part. Too much solder? Clean the tip and touch the joint again: the tip takes some of the solder with it.
+A good joint is shiny and curves up from the pad to the part. Too much solder? Clean the tip and touch the joint again.
 
 ## Step 1: SMD parts (back)
 
