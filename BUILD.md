@@ -50,7 +50,7 @@ From here on it is through-hole, so take your time. Put the header on the back a
 
 ## Step 4: check before you connect power
 
-- Measure between +12 V (the square pad of the power header) and ground, with the red lead on +12 V. The meter should not beep.
+- Check for shorts between +12 V and ground.
 - Check your power cable. On this board, pins 1 and 2 (the end with the square pad, marked +12V) are +12 V, 3 to 8 are ground, 9 and 10 are not connected.
 
 If you plug the cable in the wrong way round, the module does not work, but Q26 protects it.
