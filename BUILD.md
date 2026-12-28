@@ -34,8 +34,6 @@ Take one value out of its bag at a time, so nothing gets mixed up.
 
 Check every joint, and look for solder bridges between the two legs that sit close together.
 
-On Q26 to Q30 those two legs are connected on the board on purpose, because these MOSFETs are used as diodes. A bridge there does no harm.
-
 ## Step 2: power header (back)
 
 Put the header on the back and solder it on the front. Do this **before** the switches and the Q jack, because they sit right next to these joints.
