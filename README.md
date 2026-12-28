@@ -53,9 +53,9 @@ The columns are the four switches, from top to bottom on the panel.
 | `Schematic_De_Decoder.pdf` | Schematic |
 | `BUILD.md` | Build guide |
 | `parts.csv` | Complete parts list for the kit |
-| `kicad/` | KiCad board (no KiCad schematic) |
+| `kicad/` | KiCad boards: the PCB and the aluminium panel (no KiCad schematic) |
 | `assembly/` | Everything to order it: Gerbers with drill file, BOM and placement file for the SMD parts (all on the back) |
-| `panel/` | Panel drawing at true scale (PDF) and laser cutting file (SVG) |
+| `panel/` | Panel drawing at true scale (PDF), laser cutting file (SVG) and Gerber files for an aluminium panel (1 layer, 1.6 mm) |
 | `rev-1.0/` | The old, tested version |
 
 ## Building it
@@ -66,4 +66,4 @@ The [build guide](BUILD.md) has the placement map, the solder order, a test and 
 
 **Power header:** pins 1 and 2 (the square pad end) are +12 V, 3 to 8 are ground, 9 and 10 (-12 V) are not connected. Check this against your own cable.
 
-**Check before ordering:** print the panel PDF at 100% and lay your own parts on it. The switch footprint and the switch slots in the panel are not verified with real parts yet. When you have the parts placed for you, check the rotation of the MOSFETs in the preview.
+**Check before ordering:** print the panel PDF at 100% and lay your own parts on it. The switch slots in the panel are made for a lever of 3.9 mm that moves 2.2 mm. The panel and the switch footprint are not tested with real parts yet. When you have the parts placed for you, check the rotation of the MOSFETs in the preview.
