@@ -8,6 +8,8 @@ New to SMD? It is easier than through-hole. Start with the [build guide](BUILD.m
 
 ![Schematic](images/schematic.png)
 
+![Simulation](https://www.falstad.com/s.py?s=Jmx2Nz)
+
 ## How it works
 
 Inputs A and B select one of four rows. Each row has an LED and a switch. When the selected row's switch is on, output Q goes high.
